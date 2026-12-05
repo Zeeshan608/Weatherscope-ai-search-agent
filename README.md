@@ -11,21 +11,12 @@
 ![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square)
 ![OpenWeatherMap](https://img.shields.io/badge/OpenWeatherMap-EB6E4B?style=flat-square)
 ![Nimble](https://img.shields.io/badge/Nimble-Web_Search-0EA5E9?style=flat-square)
-![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 **[🔗 Try the live app → weatherscope-ai-search-agent-804.streamlit.app](https://weatherscope-ai-search-agent-804.streamlit.app/)**
 
 *Created by **Zeeshan Ahmad***
 
 </div>
-
----
-
-## 📸 Preview
-
-> Add a screenshot of your app here: save it as `docs/screenshot.png` and it will show up below.
-
-![WeatherScope AI Screenshot](docs/screenshot.png)
 
 ---
 
@@ -95,12 +86,9 @@ weatherscope-ai-search-agent/
 
 ## 🚀 Run Locally
 
-### 1. Clone the repository
+### 1. Get the code
 
-```bash
-git clone https://github.com/<your-username>/weatherscope-ai-search-agent.git
-cd weatherscope-ai-search-agent
-```
+Clone or download this repository, then open a terminal in the project folder.
 
 ### 2. Create and activate a virtual environment
 
@@ -192,31 +180,12 @@ API keys are never committed to this repository. `.env` and `.streamlit/secrets.
 
 ## 👨‍💻 Author
 
-<div align="center">
-
-### **Zeeshan Ahmad**
-*AI & Python Developer*
-
-[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/your-github-username)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-linkedin-username)
-
-</div>
-
-Designed and developed by **Zeeshan Ahmad**, as an end-to-end AI agent project covering LLM tool calling, API integration, frontend design and cloud deployment.
-
-Feedback, suggestions and contributions are welcome. Feel free to open an issue or submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License. © 2026 Zeeshan Ahmad.
+**Zeeshan Ahmad**
 
 ---
 
 <div align="center">
 
-**Built with ❤️ by [Zeeshan Ahmad] using Groq, OpenWeatherMap, Nimble and Streamlit**
-
+**Built with ❤️ by Zeeshan Ahmad using Groq, OpenWeatherMap, Nimble and Streamlit**
 
 </div>
